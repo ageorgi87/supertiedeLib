@@ -1,0 +1,14 @@
+{
+  "name": "supertiede-lib",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "build": "pnpm --filter '@supertiede/*' build",
+    "test": "pnpm --filter '@supertiede/*' test",
+    "release": "pnpm build && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.31.0",
+    "prettier": "catalog:"
+  }
+}

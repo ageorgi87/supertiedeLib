@@ -1,0 +1,8 @@
+packages:
+  - 'packages/*'
+
+catalog:
+  typescript: ^6.0.0
+  vitest:     ^4.0.0
+  tsup:       ^8.5.0
+  prettier:   ^3.8.0
