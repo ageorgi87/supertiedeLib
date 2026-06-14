@@ -1,0 +1,45 @@
+{
+  "name": "@supertiede/utils",
+  "version": "0.1.0",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types":   "./dist/index.d.ts",
+      "import":  "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./string": {
+      "types":   "./dist/string/index.d.ts",
+      "import":  "./dist/string/index.mjs",
+      "require": "./dist/string/index.cjs"
+    },
+    "./date": {
+      "types":   "./dist/date/index.d.ts",
+      "import":  "./dist/date/index.mjs",
+      "require": "./dist/date/index.cjs"
+    },
+    "./geo": {
+      "types":   "./dist/geo/index.d.ts",
+      "import":  "./dist/geo/index.mjs",
+      "require": "./dist/geo/index.cjs"
+    }
+  },
+  "main":   "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types":  "./dist/index.d.ts",
+  "files":  ["dist"],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test":  "vitest run",
+    "dev":   "vitest"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "tsup":       "catalog:",
+    "vitest":     "catalog:"
+  }
+}
